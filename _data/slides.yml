@@ -31,7 +31,7 @@
     as well as Basic Auth for situations where OAuth isn't available.
   button:
     text: Learn more
-    url: https://docs.alerta.io/en/latest/release-notes.html
+    url: https://docs.alerta.io/release-notes.html
 
 - title: Deploy using Docker.
   text: >
@@ -58,12 +58,12 @@
 - title: Partition alerts by customer.
   text: >
     Manage multiple customers using a single instance of Alerta
-    via <a href="https://docs.alerta.io/en/latest/customerviews.html">customer views.</a>
+    via <a href="https://docs.alerta.io/customer-views.html">customer views.</a>
     Customers can only see and action their own alerts. An admin
     user can see alerts from all customers.
   button:
     text: Learn more
-    url: https://docs.alerta.io/en/latest/customerviews.html
+    url: https://docs.alerta.io/customer-views.html
 
 # - title:
 #   text: >
